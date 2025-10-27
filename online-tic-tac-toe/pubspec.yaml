@@ -1,0 +1,24 @@
+name: online_tic_tac_toe
+description: A Flutter project for an online Tic Tac Toe game.
+publish_to: 'none' 
+
+environment:
+  sdk: '>=2.12.0 <3.0.0'
+
+dependencies:
+  flutter:
+    sdk: flutter
+  firebase_core: ^2.10.0
+  cloud_firestore: ^3.3.0
+  provider: ^6.0.0
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+
+flutter:
+  uses-material-design: true
+
+  assets:
+    - assets/images/  # Add your image assets here if needed
+    - assets/sounds/  # Add your sound assets here if needed
